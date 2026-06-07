@@ -1,0 +1,9 @@
+{
+  "profile": {
+    "username": "Fathiya",
+    "email": "fathiya@example.com",
+    "bio": "Computer Science Studentnm mn",
+    "notifications": true
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
